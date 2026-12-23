@@ -4,6 +4,7 @@
 // @version      1.0
 // @description  Download LMSYS Arena chat conversations as Markdown files
 // @author       ogglobi
+// @match        *://arena.ai/*
 // @match        *://lmarena.ai/*
 // @match        *://chat.lmsys.org/*
 // @icon         https://lmarena.ai/favicon.ico
